@@ -14,12 +14,12 @@ const bricolageGrotesque = Bricolage_Grotesque({
 
 export const metadata: Metadata = {
   ...generatePageMetadata({
-    title: 'Ajaypal Singh | Founder and Builder',
+    title: 'Ajaypal Singh | Founder & CEO, Ojaven',
     description:
-      'Ajaypal Singh is a founder and builder creating products and companies. Currently building Ojaven, a platform for modern agencies.',
+      'Ajaypal Singh is Founder & CEO, Ojaven — the all-in-one platform for marketing agencies.',
   }),
   title: {
-    default: 'Ajaypal Singh | Founder and Builder',
+    default: 'Ajaypal Singh | Founder & CEO, Ojaven',
     template: '%s | Ajaypal Singh',
   },
   verification: {

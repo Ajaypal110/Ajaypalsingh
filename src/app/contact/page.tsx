@@ -4,9 +4,9 @@ import { generatePageMetadata, generateContactPageJsonLd } from '@/lib/seo'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = generatePageMetadata({
-  title: 'Contact — Ajaypal Singh',
+  title: 'Contact',
   description:
-    'Get in touch with Ajaypal Singh regarding founder discussions, Ojaven, software architecture, or collaborations.',
+    'Get in touch with Ajaypal Singh, Founder & CEO, Ojaven, regarding founder discussions, Ojaven, software architecture, or collaborations.',
   path: '/contact',
   keywords: [
     'contact Ajaypal Singh',

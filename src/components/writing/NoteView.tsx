@@ -211,6 +211,9 @@ export function NoteView({ article, related }: NoteViewProps) {
                 <span aria-hidden="true" className="w-1 h-1 rounded-full bg-[#B8BCD6]" />
                 <span>{article.readingTime}</span>
               </div>
+              {article.updatedLabel && (
+                <p className="m-0 mt-2 text-[14px] text-[#5A5F7A]">{article.updatedLabel}</p>
+              )}
               <h1 className="m-0 mt-6 sm:mt-7 text-5xl sm:text-7xl lg:text-[100px] xl:text-[124px] font-medium leading-[0.92] tracking-[-0.065em] text-[#0F1330]">
                 {article.title}
               </h1>
@@ -235,7 +238,7 @@ export function NoteView({ article, related }: NoteViewProps) {
                   >
                     Ajaypal Singh
                   </Link>
-                  <div className="text-[14px] text-[#5A5F7A]">Founder and builder</div>
+                  <div className="text-[14px] text-[#5A5F7A]">Founder &amp; CEO, Ojaven</div>
                 </div>
               </div>
             </div>
@@ -522,7 +525,7 @@ export function NoteView({ article, related }: NoteViewProps) {
                 <div>
                   <p className="m-0 text-sm text-[#AEB5FF] font-medium">Where it stands</p>
                   <p className="m-0 mt-1.5 text-xl sm:text-[22px] tracking-[-0.02em]">
-                    Ojaven is in development. Planned launch: 10 July 2027.
+                    Ojaven is in private build and testing. Planned public launch: 10 July 2027.
                   </p>
                 </div>
                 <Link
@@ -663,7 +666,7 @@ export function NoteView({ article, related }: NoteViewProps) {
                 Ajaypal Singh
               </p>
               <p className="m-0 mt-3 text-base sm:text-lg text-[#D6DAFF] leading-[1.45]">
-                Founder and builder. I build products and the companies behind them. Currently building Ojaven.
+                Founder &amp; CEO, Ojaven. I build products and the companies behind them.
               </p>
             </div>
 

@@ -1,6 +1,6 @@
 /* TEAM */
 Name: Ajaypal Singh
-Role: Founder, Builder, Entrepreneur
+Role: Founder & CEO, Ojaven
 Location: India
 Website: https://ajaypalsingh.in
 
@@ -11,7 +11,7 @@ Styling: Tailwind CSS v4
 Animation: Motion (motion/react)
 Fonts: Inter, Instrument Serif
 Hosting: Vercel
-Last Updated: 2026-09-17
+Last Updated: 2026-12-18
 
 /* THANKS */
 Built with passion and patience.

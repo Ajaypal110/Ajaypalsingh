@@ -30,60 +30,121 @@ export function OjavenView() {
   const questions: Question[] = [
     {
       t: "Why I'm building it",
-      a: "I co-run Vertexa Digitals, a marketing agency where we've used GoHighLevel for years. Running an agency on legacy tools meant hitting documented pain points daily: steep 4-week learning curves, brittle automations that misfire, compounding costs that easily balloon to $1,500+/mo, and keyword-based bots that fail real conversations. Vertexa is Ojaven's first customer — we are dogfooding every single feature we build.",
+      a: "I co-run a marketing agency, and for years we ran it on a stack of separate tools. The pain was the same every day: weeks of learning before a tool paid off, automations that broke quietly, costs that grew past $1,500 a month, and chat bots that failed real conversations. That agency is Ojaven's first customer, and we use every feature in our own client work before anyone else sees it.",
     },
     {
       t: 'The problem I see',
-      a: "Most agency platforms today predate the modern AI era and are drowning under bloated, pre-2018 architecture. Agencies get trapped paying 6.75x markups on basic infrastructure, dealing with fragile third-party integrations, and managing disconnected tools. The market doesn't need another shallow AI demo wrapper; it needs a rock-solid operational system built with deep, hands-on agency expertise.",
+      a: 'Most agency software was designed before modern AI and has grown by adding menus, not by rethinking the work. Agencies pay steep markups on phone and email usage, hold their tools together with fragile connectors, and lose hours moving information between apps. The market does not need another AI demo. It needs one dependable operating system, built by people who run agencies.',
     },
     {
       t: 'What I want it to become',
-      a: "Full GoHighLevel feature parity across all major modules — CRM, pipelines, proposals, invoicing, omnichannel inbox, funnels, calendars, marketing campaigns, and white-label sub-accounts — rebuilt cleaner and faster. On top of that foundation sits our native three-pillar AI suite: AI Builder (plain-language asset creation), AI Capture (intelligent lead qualification), and AI Migration (automated switching from GHL).",
+      a: 'Every major module an agency runs on, in one product, one login and one bill: CRM and pipelines, proposals and invoices, a unified inbox, calendars and booking, automation, websites and funnels, email and social marketing, SEO, reporting, and white-label client accounts. All of it is built cleaner and faster than what agencies use today. On top sits a native AI layer: AI Builder (describe a workflow in plain language and Ojaven builds it), AI agents (qualify leads, answer chats and calls, book meetings) and AI Migration (move an agency from its current platform automatically).',
     },
     {
       t: "What I'm learning",
-      a: "Breadth first, then targeted depth. Having 23 modular areas work cohesively in an idempotent, clean architecture matters more than adding surface-level bloat. And automated tests only prove logic, not delivery — real click-testing and runtime validation against actual databases and providers is what catches critical flaws before they ever touch a user.",
+      a: 'Build the full breadth first, then go deep module by module. A clean, consistent architecture across every module matters more than piling on features. Automated tests prove the logic; only real click-testing against real databases and real providers proves the product.',
+    },
+  ]
+
+  const standingCards = [
+    {
+      title: 'Three products',
+      body: 'Ojaven (the platform), Ojaven Files (files.ojaven.com, file sharing and storage for teams and clients) and Ojaven Portal (portal.ojaven.com, the white-label client portal).',
+    },
+    {
+      title: 'CRM and sales',
+      body: 'Contacts, companies, pipelines, proposals, invoices, custom fields and custom objects.',
+    },
+    {
+      title: 'Client portal',
+      body: "Approvals, messages, requests, leads, weekly updates, results, meeting notes, brand kit and client ratings, all under the agency's own brand.",
+    },
+    {
+      title: 'Unified inbox',
+      body: 'Every client conversation in one place: email, texts, messaging apps, social messages and live chat. Connect the channels you already use, and every reply lands in one inbox.',
+    },
+    {
+      title: 'Calendars',
+      body: 'Booking pages with 20+ designs, two-way calendar sync, video meetings, reminders and round-robin.',
+    },
+    {
+      title: 'Automation',
+      body: 'A visual workflow builder with a large library of triggers and actions, goals, waits and branching.',
+    },
+    {
+      title: 'Phone and AI',
+      body: 'Business phone numbers, AI voice agents, AI chat agents and an AI agent studio.',
+    },
+    {
+      title: 'SEO',
+      body: 'Site audits, rank tracking, AI-search visibility, and fixes applied to the live site after the client approves.',
+    },
+    {
+      title: 'Marketing',
+      body: 'Email campaigns, a social planner across all major networks, forms, surveys and review management.',
+    },
+    {
+      title: 'Growth tools',
+      body: 'Websites and funnels, courses, communities, events and a store.',
+    },
+    {
+      title: 'Security',
+      body: 'Our own two-factor sign-in, secure one-time sign-in codes, strict isolation between agencies and clients, and nightly encrypted backups.',
     },
   ]
 
   const roadSteps: RoadStep[] = [
     {
       when: '10 July 2026',
-      what: 'Started Building',
+      what: 'Started building',
       bg: '#1F2AD6',
       align: 'text-left',
       justify: 'justify-start',
     },
     {
       when: 'August 2026',
-      what: 'Core Architecture & Automations',
+      what: 'Core architecture, CRM, pipelines, team roles',
       bg: '#1F2AD6',
-      align: 'text-left lg:text-center',
-      justify: 'justify-start lg:justify-center',
+      align: 'text-left xl:text-center',
+      justify: 'justify-start xl:justify-center',
     },
     {
-      when: 'Now (Sep 2026)',
-      what: 'Client Portal & Parity Build',
+      when: 'September 2026',
+      what: 'Client portal, proposals, invoices, booking pages',
+      bg: '#1F2AD6',
+      align: 'text-left xl:text-center',
+      justify: 'justify-start xl:justify-center',
+    },
+    {
+      when: 'October–November 2026',
+      what: 'Automation engine, unified inbox, phone and AI agents, SEO module',
+      bg: '#1F2AD6',
+      align: 'text-left xl:text-center',
+      justify: 'justify-start xl:justify-center',
+    },
+    {
+      when: 'December 2026 (now)',
+      what: "Calendars, social planner, Ojaven Files, email marketing, the client portal's daily routine, security",
       bg: '#F7F7F5',
       border: '9px solid #1F2AD6',
-      align: 'text-left lg:text-center',
-      justify: 'justify-start lg:justify-center',
+      align: 'text-left xl:text-center',
+      justify: 'justify-start xl:justify-center',
       isCurrent: true,
     },
     {
-      when: 'Late 2026',
-      what: 'Unified Inbox & AI Suite',
+      when: 'January–June 2027',
+      what: 'Private testing with partner agencies, performance, polish',
       bg: '#F7F7F5',
       border: '1.5px dashed #8A8FB0',
-      align: 'text-left lg:text-center',
-      justify: 'justify-start lg:justify-center',
+      align: 'text-left xl:text-center',
+      justify: 'justify-start xl:justify-center',
     },
     {
       when: '10 July 2027',
-      what: 'Public Launch',
+      what: 'Public launch',
       bg: '#0F1330',
-      align: 'text-left lg:text-right',
-      justify: 'justify-start lg:justify-end',
+      align: 'text-left xl:text-right',
+      justify: 'justify-start xl:justify-end',
     },
   ]
 
@@ -123,13 +184,13 @@ export function OjavenView() {
             <dl className="divide-y divide-[#ECEEF8]">
               <div className="flex justify-between items-center py-4">
                 <dt className="text-[#5A5F7A] text-[15px]">My role</dt>
-                <dd className="font-medium text-[17px] text-[#0F1330]">Founder</dd>
+                <dd className="font-medium text-[17px] text-[#0F1330]">Founder &amp; CEO</dd>
               </div>
               <div className="flex justify-between items-center py-4">
                 <dt className="text-[#5A5F7A] text-[15px]">Status</dt>
                 <dd className="font-medium text-[17px] text-[#0F1330] flex items-center gap-2.5">
                   <span className="w-2 h-2 rounded-full bg-[#1F2AD6] live shadow-[0_0_0_0_rgba(31,42,214,0.5)]" />
-                  In development
+                  Private build, in testing
                 </dd>
               </div>
               <div className="flex justify-between items-center py-4">
@@ -139,10 +200,10 @@ export function OjavenView() {
               <div className="flex justify-between items-center py-4">
                 <dt className="text-[#5A5F7A] text-[15px]">Planned launch</dt>
                 <dd className="font-medium text-[17px] text-[#0F1330]">
-                  10 July 2027{' '}
-                  <span className="text-[#5A5F7A] font-normal">
-                    ({days !== null ? `${days} days` : 'calculating...'})
-                  </span>
+                  10 July 2027
+                  {days !== null && (
+                    <span className="text-[#5A5F7A] font-normal"> ({days} days)</span>
+                  )}
                 </dd>
               </div>
               <div className="flex justify-between items-center py-4">
@@ -238,16 +299,9 @@ export function OjavenView() {
         </div>
       </section>
 
-      {/* SECTION 2: CONCEPT ILLUSTRATION STAGE */}
+      {/* SECTION 2: VISUAL STAGE */}
       <section className="px-6 md:px-12 lg:px-16 py-8">
         <div className="stage group relative h-[520px] sm:h-[600px] lg:h-[640px] rounded-[32px] bg-[#1F2AD6] overflow-hidden flex items-center justify-center">
-          {/* Captions */}
-          <p className="absolute top-6 left-6 sm:top-7 sm:left-8 text-xs sm:text-[14px] text-[#F7F7F5] z-20 font-medium">
-            Concept illustration, not the real product
-          </p>
-          <p className="absolute bottom-6 right-6 sm:bottom-7 sm:right-8 text-xs sm:text-[14px] text-[#D6DAFF] z-20 font-medium">
-            Real screenshots go here once they exist
-          </p>
 
           {/* Layer 1 (Left background layer) */}
           <div
@@ -332,9 +386,6 @@ export function OjavenView() {
           >
             Founder&apos;s notes
           </h2>
-          <p className="max-w-[320px] text-base sm:text-[18px] leading-[1.45] text-[#5A5F7A]">
-            Answers in my own words. The bracketed parts are still to be written.
-          </p>
         </div>
 
         <div className="divide-y divide-[#DADCE8]">
@@ -354,7 +405,35 @@ export function OjavenView() {
         </div>
       </section>
 
-      {/* SECTION 4: ROAD TO LAUNCH */}
+      {/* SECTION 4: WHERE OJAVEN STANDS */}
+      <section aria-labelledby="standing-title" className="px-6 md:px-12 lg:px-16 pt-24 lg:pt-36">
+        <div className="border-b border-[#0F1330] pb-6 sm:pb-8">
+          <h2
+            id="standing-title"
+            className="text-3xl sm:text-5xl lg:text-[64px] font-medium tracking-[-0.05em]"
+          >
+            Where Ojaven stands (December 2026)
+          </h2>
+        </div>
+
+        <div className="mt-10 sm:mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          {standingCards.map((card) => (
+            <div
+              key={card.title}
+              className="bg-white border border-[#DADCE8] rounded-[22px] p-6 sm:p-7 flex flex-col gap-2.5"
+            >
+              <h3 className="m-0 text-xl sm:text-[22px] font-medium tracking-[-0.03em] text-[#0F1330]">
+                {card.title}
+              </h3>
+              <p className="m-0 text-[15px] sm:text-base leading-[1.55] text-[#5A5F7A]">
+                {card.body}
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* SECTION 5: ROAD TO LAUNCH */}
       <section aria-labelledby="road-title" className="px-6 md:px-12 lg:px-16 pt-24 lg:pt-36">
         <h2
           id="road-title"
@@ -367,16 +446,16 @@ export function OjavenView() {
           {/* Desktop timeline track connecting line */}
           <div
             aria-hidden="true"
-            className="hidden lg:block absolute top-[17px] left-[18px] right-[18px] h-[2px] bg-[#DADCE8]"
+            className="hidden xl:block absolute top-[17px] left-[18px] right-[18px] h-[2px] bg-[#DADCE8]"
           />
           <div
             aria-hidden="true"
-            className="hidden lg:block absolute top-[17px] left-[18px] w-[50%] h-[2px] bg-[#1F2AD6]"
+            className="hidden xl:block absolute top-[17px] left-[18px] w-[68%] h-[2px] bg-[#1F2AD6]"
           />
 
-          <ol className="list-none m-0 p-0 relative grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 lg:gap-5">
+          <ol className="list-none m-0 p-0 relative grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-7 gap-8 xl:gap-4">
             {roadSteps.map((r, idx) => (
-              <li key={idx} className={`${r.align} flex flex-col items-start lg:block`}>
+              <li key={idx} className={`${r.align} flex flex-col items-start xl:block`}>
                 <div className={`flex ${r.justify} w-full`}>
                   <span
                     className="w-9 h-9 rounded-full shrink-0 block"
@@ -387,7 +466,7 @@ export function OjavenView() {
                   />
                 </div>
                 <p className="mt-4 sm:mt-5 text-[14px] text-[#5A5F7A]">{r.when}</p>
-                <h3 className="mt-1.5 text-xl sm:text-2xl lg:text-[26px] font-medium tracking-[-0.03em] text-[#0F1330]">
+                <h3 className="mt-1.5 text-lg sm:text-xl font-medium tracking-[-0.025em] leading-[1.3] text-[#0F1330]">
                   {r.what}
                 </h3>
               </li>

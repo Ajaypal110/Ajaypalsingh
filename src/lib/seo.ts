@@ -21,7 +21,7 @@ interface PageMetaOptions {
 export function generatePageMetadata(options: PageMetaOptions = {}): Metadata {
   const {
     title,
-    description = 'Ajaypal Singh is a founder and builder creating products and companies. Currently building Ojaven, a platform for modern agencies.',
+    description = 'Ajaypal Singh is Founder & CEO, Ojaven — the all-in-one platform for marketing agencies.',
     path = '',
     image = '/og/default.png',
     type = 'website',
@@ -30,17 +30,18 @@ export function generatePageMetadata(options: PageMetaOptions = {}): Metadata {
     noIndex = false,
   } = options
 
-  const fullTitle = title
-    ? title.includes('Ajaypal')
-      ? title
-      : `${title} | Ajaypal Singh`
-    : 'Ajaypal Singh | Founder and Builder'
+  const cleanTitle = title ? title.replace(/\s*\|\s*Ajaypal Singh$/i, '') : ''
+  const fullTitle = cleanTitle
+    ? cleanTitle.includes('Ajaypal')
+      ? cleanTitle
+      : `${cleanTitle} | Ajaypal Singh`
+    : 'Ajaypal Singh | Founder & CEO, Ojaven'
 
   const url = `${siteConfig.url}${path}`
 
   return {
     metadataBase: new URL(siteConfig.url),
-    title: fullTitle,
+    title: cleanTitle ? cleanTitle : { absolute: 'Ajaypal Singh | Founder & CEO, Ojaven' },
     description,
     applicationName: 'Ajaypal Singh',
     authors: [{ name: 'Ajaypal Singh', url: `${siteConfig.url}/about` }],
@@ -71,7 +72,7 @@ export function generatePageMetadata(options: PageMetaOptions = {}): Metadata {
           url: image,
           width: 1200,
           height: 630,
-          alt: `${fullTitle} — Ajaypal Singh`,
+          alt: fullTitle,
         },
       ],
       ...(type === 'article' && publishedTime ? { publishedTime, modifiedTime } : {}),
@@ -125,12 +126,17 @@ export function generatePersonJsonLd() {
     name: 'Ajaypal Singh',
     givenName: 'Ajaypal',
     familyName: 'Singh',
-    url: 'https://ajaypalsingh.in/',
+    url: 'https://ajaypalsingh.in',
     image: 'https://ajaypalsingh.in/og/default.png',
-    jobTitle: 'Founder',
+    jobTitle: 'Founder & CEO',
     description:
-      'Founder and builder creating products and companies. Currently building Ojaven, a platform for modern agencies.',
-    worksFor: { '@id': 'https://ajaypalsingh.in/#ojaven' },
+      'Founder & CEO, Ojaven — the all-in-one platform for marketing agencies.',
+    worksFor: {
+      '@type': 'Organization',
+      '@id': 'https://ajaypalsingh.in/#ojaven',
+      name: 'Ojaven',
+      url: 'https://ojaven.com',
+    },
     knowsAbout: [
       'Entrepreneurship',
       'Product building',
@@ -138,12 +144,11 @@ export function generatePersonJsonLd() {
       'Artificial intelligence',
       'Software',
     ],
-    email: 'mailto:ajaypalsingh82775@gmail.com',
+    email: 'mailto:contact@ojaven.com',
     sameAs: [
       'https://www.linkedin.com/in/ajaypalsingh110/',
       'https://x.com/ajaypal110125',
       'https://www.instagram.com/_ajaypal_singh_/',
-      'https://www.facebook.com/profile.php?id=100085924245709',
     ],
   }
 }
@@ -154,8 +159,18 @@ export function generateOjavenOrgJsonLd() {
     '@id': 'https://ajaypalsingh.in/#ojaven',
     name: 'Ojaven',
     url: 'https://ojaven.com',
-    description: 'A platform for modern agencies.',
+    logo: 'https://ajaypalsingh.in/icon-512.png',
+    description: 'The all-in-one platform for marketing agencies.',
     founder: { '@id': 'https://ajaypalsingh.in/#person' },
+    foundingDate: '2026-07-10',
+    sameAs: [
+      'https://linkedin.com/company/ojaven',
+      'https://x.com/_ojaven',
+      'https://instagram.com/_ojaven',
+      'https://www.facebook.com/profile.php?id=61591705626766',
+      'https://www.threads.com/@_ojaven',
+      'https://www.youtube.com/@teamOjaven',
+    ],
   }
 }
 
@@ -171,7 +186,7 @@ export function generateRootJsonLd() {
         '@type': 'WebPage',
         '@id': 'https://ajaypalsingh.in/#webpage',
         url: 'https://ajaypalsingh.in/',
-        name: 'Ajaypal Singh | Founder and Builder',
+        name: 'Ajaypal Singh | Founder & CEO, Ojaven',
         isPartOf: { '@id': 'https://ajaypalsingh.in/#website' },
         about: { '@id': 'https://ajaypalsingh.in/#person' },
         primaryImageOfPage: 'https://ajaypalsingh.in/og/default.png',
@@ -201,7 +216,7 @@ export function generateAboutJsonLd() {
         '@type': 'ProfilePage',
         '@id': 'https://ajaypalsingh.in/about#webpage',
         url: 'https://ajaypalsingh.in/about',
-        name: 'About Ajaypal Singh | Founder and Builder',
+        name: 'About | Ajaypal Singh',
         isPartOf: { '@id': 'https://ajaypalsingh.in/#website' },
         mainEntity: { '@id': 'https://ajaypalsingh.in/#person' },
         dateModified: new Date().toISOString().split('T')[0],
@@ -239,9 +254,9 @@ export function generateOjavenPageJsonLd() {
         '@type': 'WebPage',
         '@id': 'https://ajaypalsingh.in/ojaven#webpage',
         url: 'https://ajaypalsingh.in/ojaven',
-        name: 'Ojaven | Founder Notes by Ajaypal Singh',
+        name: 'Ojaven | Ajaypal Singh',
         description:
-          'Ajaypal Singh on building Ojaven, a platform for modern agencies.',
+          'Ajaypal Singh, Founder & CEO, Ojaven — the all-in-one platform for marketing agencies.',
         isPartOf: { '@id': 'https://ajaypalsingh.in/#website' },
         about: { '@id': 'https://ajaypalsingh.in/#ojaven' },
         author: { '@id': 'https://ajaypalsingh.in/#person' },
@@ -324,6 +339,7 @@ export function generateWritingPageJsonLd(postSlugs: string[] = []) {
   return {
     '@context': 'https://schema.org',
     '@graph': [
+      generatePersonJsonLd(),
       {
         '@type': 'CollectionPage',
         '@id': 'https://ajaypalsingh.in/writing#webpage',
@@ -386,6 +402,7 @@ export function generateWritingSectionJsonLd(
   const path = `/writing/${section}`
 
   const graph: any[] = [
+    generatePersonJsonLd(),
     {
       '@type': 'CollectionPage',
       '@id': `https://ajaypalsingh.in${path}#webpage`,
@@ -444,11 +461,12 @@ export function generateContactPageJsonLd() {
   return {
     '@context': 'https://schema.org',
     '@graph': [
+      generatePersonJsonLd(),
       {
         '@type': 'ContactPage',
         '@id': 'https://ajaypalsingh.in/contact#webpage',
         url: 'https://ajaypalsingh.in/contact',
-        name: 'Contact Ajaypal Singh | Say Hello',
+        name: 'Contact | Ajaypal Singh',
         isPartOf: { '@id': 'https://ajaypalsingh.in/#website' },
         about: { '@id': 'https://ajaypalsingh.in/#person' },
         breadcrumb: { '@id': 'https://ajaypalsingh.in/contact#breadcrumb' },

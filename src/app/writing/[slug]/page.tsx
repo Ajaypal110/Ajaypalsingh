@@ -29,7 +29,7 @@ export async function generateMetadata({
   }
 
   return generatePageMetadata({
-    title: `${article.title} | Ajaypal Singh`,
+    title: article.title,
     description: article.excerpt,
     path: `/writing/${article.slug}`,
     type: 'article',

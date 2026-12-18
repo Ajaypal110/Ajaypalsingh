@@ -28,7 +28,7 @@ export async function GET() {
     url: `${base}/writing/${escape(a.slug)}`,
     freq: 'monthly',
     priority: '0.75',
-    lastmod: new Date(a.date).toISOString(),
+    lastmod: new Date(a.updatedAt || a.date).toISOString(),
   }))
 
   const all = [...staticPages, ...articlePages]

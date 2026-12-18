@@ -190,7 +190,7 @@ export function HomeView() {
                 {!imageError ? (
                   <Image
                     src="/portrait.jpg"
-                    alt="Portrait of Ajaypal Singh, founder and builder"
+                    alt="Portrait of Ajaypal Singh, Founder & CEO, Ojaven"
                     fill
                     className="object-cover"
                     onError={() => setImageError(true)}
@@ -304,7 +304,7 @@ export function HomeView() {
             >
               <div>
                 <div className="text-[#AEB5FF] font-mono text-xs">Role</div>
-                <div className="mt-1 text-[17px] font-medium">Founder and builder</div>
+                <div className="mt-1 text-[17px] font-medium">Founder &amp; CEO, Ojaven</div>
               </div>
               <div>
                 <div className="text-[#AEB5FF] font-mono text-xs">Focus</div>
@@ -555,10 +555,10 @@ export function HomeView() {
             </span>
             <span className="col-span-2 text-base flex items-center gap-2">
               <span className="live w-2 h-2 rounded-full bg-[#1F2AD6] group-hover:bg-[#AEB5FF]" />
-              In development
+              Private build, in testing
             </span>
             <span className="col-span-2 text-base flex justify-start md:justify-end items-center gap-3">
-              <span>Launch 2027</span>
+              <span>Launch 10 July 2027</span>
               <svg
                 className="ic w-4 h-4"
                 viewBox="0 0 14 14"
@@ -601,7 +601,7 @@ export function HomeView() {
               </h2>
               <span className="flex items-center gap-2 text-xs sm:text-sm text-[#D6DAFF] font-mono">
                 <span className="live w-2 h-2 rounded-full bg-[#AEB5FF]" />
-                Updated September 2026
+                Updated December 2026
               </span>
             </div>
 
@@ -613,10 +613,10 @@ export function HomeView() {
               <div className="grid grid-cols-1 sm:grid-cols-12 gap-2 sm:gap-4 py-4">
                 <dt className="sm:col-span-4 text-sm text-[#D6DAFF] font-mono pt-1">Building</dt>
                 <dd className="sm:col-span-8 m-0 text-lg sm:text-xl leading-[1.35]">
-                  My first venture,{' '}
                   <Link href="/ojaven" className="underline font-medium hover:text-[#AEB5FF] transition-colors">
                     Ojaven
                   </Link>
+                  , the all-in-one platform for marketing agencies
                 </dd>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-12 gap-2 sm:gap-4 py-4">

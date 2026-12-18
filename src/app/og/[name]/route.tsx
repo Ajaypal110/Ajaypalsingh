@@ -6,15 +6,15 @@ export const runtime = 'edge'
 const OG_PAGES: Record<string, { title: string; subtitle?: string }> = {
   default: {
     title: 'Ajaypal Singh',
-    subtitle: 'Founder and builder',
+    subtitle: 'Founder & CEO, Ojaven',
   },
   home: {
     title: 'Ajaypal Singh',
-    subtitle: 'Founder and builder',
+    subtitle: 'Founder & CEO, Ojaven',
   },
   about: {
     title: "Hi, I'm Ajaypal.",
-    subtitle: 'Founder and builder',
+    subtitle: 'Founder & CEO, Ojaven',
   },
   ojaven: {
     title: 'Ojaven',

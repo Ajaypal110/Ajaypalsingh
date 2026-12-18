@@ -22,7 +22,7 @@ const modules: ArchitectureModule[] = [
     title: 'Client Collaboration Layer',
     subtitle: 'Transparent, dignified communication',
     description:
-      'Replaces scattered Slack channels and messy email threads with a dedicated client portal that presents deliverables, approvals, and updates with total clarity.',
+      'Replaces scattered team chat channels and messy email threads with a dedicated client portal that presents deliverables, approvals, and updates with total clarity.',
     status: 'In Engineering',
   },
   {

@@ -9,7 +9,7 @@ export interface FocusItem {
 }
 
 export const nowData = {
-  lastUpdated: 'September 2026',
+  lastUpdated: 'December 2026',
   items: [
     {
       category: 'Building',

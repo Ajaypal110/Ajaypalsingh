@@ -203,7 +203,7 @@ export function Header({ active, onDark = false }: HeaderProps) {
               }`}
               style={{ color: fgSoft }}
             >
-              Founder and builder
+              Founder &amp; CEO, Ojaven
             </span>
           </span>
         </Link>

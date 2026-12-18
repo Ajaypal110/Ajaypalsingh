@@ -25,7 +25,7 @@ export async function POST(req: Request) {
     const logoUrl = 'https://raw.githubusercontent.com/Ajaypal110/Ajaypalsingh/main/public/icon-192.png'
 
     // ─────────────────────────────────────────────────────────────────────────────
-    // Template 1: Admin Notification (Delivered to Ajaypal at ajaypalsingh82775@gmail.com)
+    // Template 1: Admin Notification (Delivered to Ajaypal at contact@ojaven.com)
     // Website Signature Cobalt Blue: #1F2AD6
     // ─────────────────────────────────────────────────────────────────────────────
     const adminSubject = `[Portfolio] ${cleanTopic} from ${cleanName}`
@@ -352,7 +352,7 @@ export async function POST(req: Request) {
     await resend.batch.send([
       {
         from: 'Ajaypal Singh <contact@send.ajaypalsingh.in>',
-        to: 'ajaypalsingh82775@gmail.com',
+        to: 'contact@ojaven.com',
         replyTo: cleanEmail,
         subject: adminSubject,
         html: adminHtml,
@@ -360,7 +360,7 @@ export async function POST(req: Request) {
       {
         from: 'Ajaypal Singh <contact@send.ajaypalsingh.in>',
         to: cleanEmail,
-        replyTo: 'ajaypalsingh82775@gmail.com',
+        replyTo: 'contact@ojaven.com',
         subject: autoReplySubject,
         html: autoReplyHtml,
       },

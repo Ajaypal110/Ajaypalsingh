@@ -4,11 +4,11 @@
 export const siteConfig = {
   name: 'Ajaypal Singh',
   fullName: 'Ajaypal Singh',
-  title: 'Ajaypal Singh — Founder, Builder & Entrepreneur',
+  title: 'Ajaypal Singh | Founder & CEO, Ojaven',
   description:
-    'Ajaypal Singh is a founder, builder, and entrepreneur based in India. Currently building Ojaven — a platform for modern digital agencies. Explore builds, writing, and the journey.',
+    'Ajaypal Singh is Founder & CEO, Ojaven — the all-in-one platform for marketing agencies. Explore builds, writing, and the journey.',
   url: 'https://ajaypalsingh.in',
-  tagline: 'Founder • Builder • Entrepreneur',
+  tagline: 'Founder & CEO, Ojaven',
   location: 'India',
 
   // SEO keyword variations — used across metadata and JSON-LD
@@ -29,7 +29,7 @@ export const siteConfig = {
 
   // Social links — actual profiles provided by user
   social: {
-    email: 'ajaypalsingh82775@gmail.com',
+    email: 'contact@ojaven.com',
     linkedin: 'https://www.linkedin.com/in/ajaypalsingh110/',
     twitter: 'https://x.com/ajaypal110125',
     instagram: 'https://www.instagram.com/_ajaypal_singh_/',
@@ -43,7 +43,7 @@ export const siteConfig = {
       'A platform for modern agencies — simplifying workflows, client collaboration, and project execution for digital agencies.',
     url: 'https://ajaypalsingh.in/ojaven',
     launchDate: '10 July 2027',
-    status: 'In Development' as const,
+    status: 'Private build, in testing' as const,
   },
 
   // JSON-LD entity IDs

@@ -3,9 +3,9 @@ import { generatePageMetadata, generateOjavenPageJsonLd } from '@/lib/seo'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = generatePageMetadata({
-  title: 'Ojaven | Founder Notes by Ajaypal Singh',
+  title: 'Ojaven',
   description:
-    'Ajaypal Singh on building Ojaven, a platform for modern agencies: why it exists, where it is now and the road to its July 2027 launch.',
+    'Ajaypal Singh, Founder & CEO, Ojaven, on building the all-in-one platform for marketing agencies: why it exists, where it stands and the road to its July 2027 launch.',
   path: '/ojaven',
   image: '/og/ojaven.png',
 })

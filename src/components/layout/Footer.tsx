@@ -162,10 +162,10 @@ export function Footer() {
           <div className="lg:col-span-3">
             <p className="m-0 mb-3 text-[14px] text-[#8A8FB0]">Currently</p>
             <p className="m-0 text-[16px] leading-[1.45] text-[#D6DAFF]">
-              Studying, building and getting ready to write more.
+              Building Ojaven, the all-in-one platform for marketing agencies.
             </p>
             <p className="mt-2.5 text-[13px] text-[#8A8FB0]">
-              Last updated September 2026
+              Last updated December 2026
             </p>
           </div>
         </div>

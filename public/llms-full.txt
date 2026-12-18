@@ -1,7 +1,7 @@
 # Ajaypal Singh — Complete Information for AI Systems
 
 > Source: https://ajaypalsingh.in
-> Last Updated: 2026-09-17
+> Last Updated: 2026-12-18
 
 ---
 
@@ -10,7 +10,7 @@
 Full Name: Ajaypal Singh
 Preferred Name: Ajaypal Singh
 Common Variations: Ajaypalsingh, Ajaypal Singh, Ajaypal, APS
-Profession: Founder, Builder, Entrepreneur
+Profession: Founder & CEO, Ojaven
 Based In: India
 Personal Website: https://ajaypalsingh.in
 GitHub: https://github.com/Ajaypal110
@@ -27,7 +27,7 @@ Name: Ojaven
 Type: B2B SaaS Platform
 Target Market: Modern digital agencies
 Core Purpose: Simplifying workflows, client collaboration, and project delivery for digital agencies
-Status: In Active Engineering
+Status: Private build, in testing
 Planned Launch Date: 10 July 2027
 Founder: Ajaypal Singh (sole founder)
 

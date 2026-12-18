@@ -98,7 +98,7 @@ export function AboutView() {
         {/* Lead text & Education Box (Section 3.3) */}
         <div className="mt-12 sm:mt-16 lg:mt-24 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
           <p className="lg:col-span-6 m-0 text-2xl sm:text-3xl lg:text-[34px] leading-[1.25] tracking-[-0.025em] text-[#0F1330]">
-            I&apos;m a founder and builder. I got into technology by building with it, then got curious about everything around it: products, people and business.
+            I&apos;m the founder and CEO of Ojaven, the all-in-one platform for marketing agencies.
           </p>
           <div className="lg:col-span-6 flex flex-col justify-between gap-6">
             <p className="m-0 text-lg sm:text-xl leading-[1.5] text-[#5A5F7A]">
